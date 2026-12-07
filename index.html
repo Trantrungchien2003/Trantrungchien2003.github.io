@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Trần Trung Chiến — Software Developer Portfolio | Recruiter Kit</title>
+  <meta name="description"
+    content="Hồ sơ ứng tuyển của Trần Trung Chiến — Microsoft Dynamics 365 / .NET Developer, Java Backend (Spring Boot) & Automation Engineer. Đầy đủ kinh nghiệm, dự án, kỹ năng và CV tải trực tiếp." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <!-- IT Tech Background Layers -->
+  <canvas id="techBgCanvas" class="tech-bg-canvas" aria-hidden="true"></canvas>
+  <div class="tech-grid-overlay" aria-hidden="true"></div>
+  <div class="tech-glow-overlay" aria-hidden="true"></div>
+
+  <!-- Top Navigation -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Trang chủ">
+        <span class="brand-badge">TTC</span>
+        <span class="brand-text">
+          <strong>Trần Trung Chiến</strong>
+          <small data-i18n="brandSubtitle">Software Developer</small>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Điều hướng chính">
+        <a href="#recruiter-brief" data-i18n="navSummary">Tóm tắt</a>
+        <a href="#experience" data-i18n="navExperience">Kinh nghiệm</a>
+        <a href="#projects" data-i18n="navProjects">Dự án</a>
+        <a href="#skills" data-i18n="navSkills">Kỹ năng</a>
+        <a href="#education" data-i18n="navEducation">Học vấn</a>
+        <a href="#contact" data-i18n="navContact">Liên hệ</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="lang-toggle" id="langToggle" aria-label="Chuyển ngôn ngữ">
+          <span class="lang-pill active" data-lang="vi">VI</span>
+          <span class="lang-pill" data-lang="en">EN</span>
+        </button>
+        <button type="button" class="btn btn-primary btn-sm" id="openCvModalBtn">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            aria-hidden="true">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+            <polyline points="7 10 12 15 17 10" />
+            <line x1="12" y1="15" x2="12" y2="3" />
+          </svg>
+          <span data-i18n="btnDownloadCv">Xem & Tải CV</span>
+        </button>
+        <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Mở menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile drawer -->
+    <div class="mobile-nav" id="mobileNav" hidden>
+      <a href="#recruiter-brief" data-i18n="navSummary">Tóm tắt</a>
+      <a href="#experience" data-i18n="navExperience">Kinh nghiệm</a>
+      <a href="#projects" data-i18n="navProjects">Dự án</a>
+      <a href="#skills" data-i18n="navSkills">Kỹ năng</a>
+      <a href="#education" data-i18n="navEducation">Học vấn</a>
+      <a href="#contact" data-i18n="navContact">Liên hệ</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero / Recruiter First Impression -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="status-pill">
+            <span class="pulse-dot"></span>
+            <span data-i18n="heroStatus">Sẵn sàng nhận việc & Phỏng vấn · Nha Trang / Đà Nẵng / Remote</span>
+          </div>
+
+          <h1 class="hero-title">
+            Trần Trung Chiến
+            <span class="hero-role" data-i18n="heroRole">Microsoft Dynamics 365 / .NET & Java Backend Developer</span>
+          </h1>
+
+
+
+          <p class="hero-lead" data-i18n="heroLead">
+            Kỹ sư phần mềm tốt nghiệp Đại học Thái Bình Dương (2022–2026, GPA 3.06/4.0) với kinh nghiệm thực chiến qua
+            các kỳ thực tập QA/QC tại IVS, Java Backend Intern và OJT Dynamics 365 / .NET tại FPT Software. Thành thạo
+            C# Plug-in, Dataverse, Power Platform, Java Spring Boot WebSocket và quy trình tự động hóa n8n/Docker.
+          </p>
+
+          <div class="hero-cta">
+            <a href="assets/TranTrungChien-CV-IT.pdf" download="TranTrungChien-CV-IT.pdf" class="btn btn-primary">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                aria-hidden="true">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+                <polyline points="14 2 14 8 20 8" />
+                <line x1="12" y1="18" x2="12" y2="12" />
+                <polyline points="9 15 12 18 15 15" />
+              </svg>
+              <span data-i18n="heroDownloadIt">Tải CV Tổng hợp (PDF)</span>
+            </a>
+            <a href="assets/TranTrungChien-CV-D365.pdf" download="TranTrungChien-CV-D365.pdf" class="btn btn-secondary">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                aria-hidden="true">
+                <rect x="3" y="3" width="18" height="18" rx="2" />
+                <path d="M9 12h6M12 9v6" />
+              </svg>
+              <span data-i18n="heroDownloadD365">Tải CV D365 / .NET (PDF)</span>
+            </a>
+            <button type="button" class="btn btn-ghost copy-trigger" data-copy="choen203@gmail.com">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                aria-hidden="true">
+                <rect x="9" y="9" width="13" height="13" rx="2" />
+                <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" />
+              </svg>
+              <span data-i18n="copyEmail">Copy Email</span>
+            </button>
+          </div>
+
+          <div class="hero-links">
+            <a href="tel:+84378730096" class="quick-link">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path
+                  d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z" />
+              </svg>
+              (+84) 378 730 096
+            </a>
+            <a href="mailto:choen203@gmail.com" class="quick-link">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                <polyline points="22,6 12,13 2,6" />
+              </svg>
+              choen203@gmail.com
+            </a>
+            <a href="https://www.linkedin.com/in/trantrungchien0402" target="_blank" rel="noopener noreferrer"
+              class="quick-link">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
+                <rect x="2" y="9" width="4" height="12" />
+                <circle cx="4" cy="4" r="2" />
+              </svg>
+              LinkedIn
+            </a>
+            <a href="https://github.com/Trantrungchien2003/Chat-bot-face-book-messenger-n8n.git" target="_blank"
+              rel="noopener noreferrer" class="quick-link">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path
+                  d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+              </svg>
+              GitHub
+            </a>
+          </div>
+        </div>
+
+        <aside class="profile-card">
+          <div class="terminal-bar" aria-hidden="true">
+            <div class="terminal-dots">
+              <span></span><span></span><span></span>
+            </div>
+            <span class="terminal-title">engineer.profile.json</span>
+            <span class="terminal-status">● READY</span>
+          </div>
+          <div class="profile-card-top">
+            <img src="assets/avatar.jpg" alt="Ảnh chân dung Trần Trung Chiến" class="avatar" />
+            <div>
+              <span class="mono-tag">ID: 04/02/2004</span>
+              <h2 class="profile-name">Trần Trung Chiến</h2>
+              <p class="profile-location">Nha Trang, Khánh Hòa</p>
+            </div>
+          </div>
+
+          <div class="metrics-grid">
+            <div class="metric-item">
+              <strong>Top 5 / 7</strong>
+              <span data-i18n="metricFpt">Đánh giá cuối khóa .NET Fresher (FPT)</span>
+            </div>
+            <div class="metric-item">
+              <strong>3.06 / 4.0</strong>
+              <span data-i18n="metricGpa">GPA Kỹ thuật Phần mềm</span>
+            </div>
+            <div class="metric-item">
+              <strong>&gt;85%</strong>
+              <span data-i18n="metricCoverage">Unit Test Coverage (JUnit/Mockito)</span>
+            </div>
+            <div class="metric-item">
+              <strong>~200</strong>
+              <span data-i18n="metricTests">Test cases CRM tại IVS</span>
+            </div>
+          </div>
+
+          <div class="profile-checklist">
+            <div class="check-row">
+              <span class="check-icon">✓</span>
+              <span data-i18n="check1">5 C# Plug-ins (13 steps) & PCF Controls trên D365</span>
+            </div>
+            <div class="check-row">
+              <span class="check-icon">✓</span>
+              <span data-i18n="check2">Java 17 Spring Boot WebSocket (~100 concurrent)</span>
+            </div>
+            <div class="check-row">
+              <span class="check-icon">✓</span>
+              <span data-i18n="check3">n8n Chatbot + Docker (~500 tin nhắn/ngày)</span>
+            </div>
+            <div class="check-row">
+              <span class="check-icon">✓</span>
+              <span data-i18n="check4">Đọc hiểu tốt tài liệu kỹ thuật tiếng Anh</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Recruiter Quick Briefing / Fit Selector -->
+    <section class="section section-alt" id="recruiter-brief">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker" data-i18n="briefKicker">DÀNH CHO NHÀ TUYỂN DỤNG</span>
+            <h2 class="section-title" data-i18n="briefTitle">Tổng quan nhanh & Độ phù hợp vị trí</h2>
+          </div>
+          <p class="section-subtitle" data-i18n="briefSubtitle">
+            Chọn vị trí bạn đang tuyển để xem ngay kinh nghiệm, công nghệ và thành tựu phù hợp nhất.
+          </p>
+        </div>
+
+        <div class="role-tabs" role="tablist" aria-label="Chọn vị trí tuyển dụng">
+          <button type="button" class="role-tab active" data-role="d365" role="tab" aria-selected="true">
+            Dynamics 365 / .NET Developer
+          </button>
+          <button type="button" class="role-tab" data-role="java" role="tab" aria-selected="false">
+            Java Backend Developer
+          </button>
+          <button type="button" class="role-tab" data-role="automation" role="tab" aria-selected="false">
+            Automation / QA & AI Workflow
+          </button>
+        </div>
+
+        <div class="role-panel" id="rolePanel">
+          <!-- Populated dynamically by app.js for instant VI/EN + Role switching -->
+        </div>
+
+        <!-- Essential Info Strip for HR -->
+        <div class="hr-info-grid">
+          <div class="hr-card">
+            <span class="hr-label" data-i18n="hrBirthLabel">Ngày sinh</span>
+            <strong>04/02/2004</strong>
+          </div>
+          <div class="hr-card">
+            <span class="hr-label" data-i18n="hrEduLabel">Bằng cấp</span>
+            <strong data-i18n="hrEduValue">Cử nhân CNTT / KTPM (2022–2026)</strong>
+          </div>
+          <div class="hr-card">
+            <span class="hr-label" data-i18n="hrLocLabel">Địa điểm làm việc</span>
+            <strong data-i18n="hrLocValue">Nha Trang, Đà Nẵng hoặc Remote</strong>
+          </div>
+          <div class="hr-card">
+            <span class="hr-label" data-i18n="hrLangLabel">Tiếng Anh</span>
+            <strong data-i18n="hrLangValue">Đọc hiểu tài liệu dự án & kỹ thuật</strong>
+          </div>
+          <div class="hr-card">
+            <span class="hr-label" data-i18n="hrToolsLabel">Công cụ cộng tác</span>
+            <strong>Git, Jira, Outlook, MS Teams</strong>
+          </div>
+          <div class="hr-card">
+            <span class="hr-label" data-i18n="hrAiLabel">Đào tạo bổ sung</span>
+            <strong data-i18n="hrAiValue">Claude AI Agent Skills (FPT Software)</strong>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience Timeline -->
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker" data-i18n="expKicker">KINH NGHIỆM THỰC TẾ</span>
+            <h2 class="section-title" data-i18n="expTitle">Lộ trình làm việc & Thực tập</h2>
+          </div>
+          <p class="section-subtitle" data-i18n="expSubtitle">
+            Từ kiểm thử phần mềm (QA/QC), phát triển Java Backend đến đào tạo Fresher & OJT doanh nghiệp tại FPT
+            Software.
+          </p>
+        </div>
+
+        <div class="timeline" id="experienceTimeline">
+          <!-- Rendered by app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Showcase -->
+    <section class="section section-alt" id="projects">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker" data-i18n="projKicker">DỰ ÁN TIÊU BIỂU</span>
+            <h2 class="section-title" data-i18n="projTitle">Sản phẩm & Kết quả đo lường được</h2>
+          </div>
+          <div class="filter-bar" id="projectFilters" aria-label="Lọc dự án theo chuyên môn">
+            <button type="button" class="filter-btn active" data-filter="all" data-i18n="filterAll">Tất cả (5)</button>
+            <button type="button" class="filter-btn" data-filter="d365">D365 & .NET</button>
+            <button type="button" class="filter-btn" data-filter="java">Java Backend</button>
+            <button type="button" class="filter-btn" data-filter="automation">Automation & n8n</button>
+          </div>
+        </div>
+
+        <div class="projects-grid" id="projectsGrid">
+          <!-- Rendered by app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Technical & Soft Skills -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker" data-i18n="skillKicker">NĂNG LỰC CHUYÊN MÔN</span>
+            <h2 class="section-title" data-i18n="skillTitle">Kỹ năng kỹ thuật & Kỹ năng mềm</h2>
+          </div>
+        </div>
+
+        <div class="skills-layout" id="skillsLayout">
+          <!-- Rendered by app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Education & Activities -->
+    <section class="section section-alt" id="education">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker" data-i18n="eduKicker">HỌC VẤN & HOẠT ĐỘNG</span>
+            <h2 class="section-title" data-i18n="eduTitle">Nền tảng đào tạo & Hoạt động ngoại khóa</h2>
+          </div>
+        </div>
+
+        <div class="edu-grid" id="educationGrid">
+          <!-- Rendered by app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact / Recruiter Action Section -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="contact-card">
+          <div class="contact-info">
+            <span class="section-kicker" data-i18n="contactKicker">LIÊN HỆ PHỎNG VẤN</span>
+            <h2 class="section-title" data-i18n="contactTitle">Kết nối nhanh với Trần Trung Chiến</h2>
+            <p class="contact-desc" data-i18n="contactDesc">
+              Sẵn sàng trao đổi về cơ hội Fresher / Junior cho vị trí Microsoft Dynamics 365, .NET Backend, Java Backend
+              hoặc Automation/QA. Phản hồi nhanh qua điện thoại và email.
+            </p>
+
+            <div class="contact-methods">
+              <div class="contact-row">
+                <div>
+                  <span class="contact-label" data-i18n="lblPhone">Điện thoại / Zalo</span>
+                  <a href="tel:+84378730096" class="contact-value">(+84) 378 730 096</a>
+                </div>
+                <button type="button" class="btn btn-sm btn-secondary copy-trigger" data-copy="0378730096"
+                  data-i18n="btnCopy">Copy</button>
+              </div>
+
+              <div class="contact-row">
+                <div>
+                  <span class="contact-label" data-i18n="lblEmailPrimary">Email liên hệ</span>
+                  <a href="mailto:choen203@gmail.com" class="contact-value">choen203@gmail.com</a>
+                </div>
+                <button type="button" class="btn btn-sm btn-secondary copy-trigger" data-copy="choen203@gmail.com"
+                  data-i18n="btnCopy">Copy</button>
+              </div>
+
+              <div class="contact-row">
+                <div>
+                  <span class="contact-label" data-i18n="lblAddress">Địa chỉ</span>
+                  <span class="contact-value">38 Mai Thị Đông, Tây Nha Trang, Khánh Hòa</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-actions-box">
+            <h3 data-i18n="cvBoxTitle">Hồ sơ PDF sẵn sàng tải xuống</h3>
+            <p data-i18n="cvBoxDesc">
+              Chọn bản CV phù hợp với vị trí bạn đang tuyển dụng hoặc xem trực tiếp trên trình duyệt.
+            </p>
+            <div class="cv-file-list">
+              <div class="cv-file-item">
+                <div>
+                  <strong>CV Tổng hợp — Nhân viên CNTT</strong>
+                  <small>D365 OJT · Java Backend · n8n · QA/QC</small>
+                </div>
+                <div class="cv-file-btns">
+                  <button type="button" class="btn btn-sm btn-ghost preview-cv-btn"
+                    data-src="assets/TranTrungChien-CV-IT.pdf" data-title="CV Tổng hợp — Nhân viên CNTT"
+                    data-i18n="btnPreview">Xem</button>
+                  <a href="assets/TranTrungChien-CV-IT.pdf" download="TranTrungChien-CV-IT.pdf"
+                    class="btn btn-sm btn-primary" data-i18n="btnDownload">Tải về</a>
+                </div>
+              </div>
+
+              <div class="cv-file-item">
+                <div>
+                  <strong>CV Chuyên sâu — Dynamics 365 & .NET</strong>
+                  <small>Dataverse · C# Plug-ins · PCF · Power Automate</small>
+                </div>
+                <div class="cv-file-btns">
+                  <button type="button" class="btn btn-sm btn-ghost preview-cv-btn"
+                    data-src="assets/TranTrungChien-CV-D365.pdf" data-title="CV Chuyên sâu — Microsoft Dynamics 365"
+                    data-i18n="btnPreview">Xem</button>
+                  <a href="assets/TranTrungChien-CV-D365.pdf" download="TranTrungChien-CV-D365.pdf"
+                    class="btn btn-sm btn-primary" data-i18n="btnDownload">Tải về</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="social-row">
+              <a href="https://www.linkedin.com/in/trantrungchien0402" target="_blank" rel="noopener noreferrer"
+                class="btn btn-secondary btn-full">
+                LinkedIn Profile
+              </a>
+              <a href="https://github.com/vchattalk-byte/VCHAT-TALK-TEAM.git" target="_blank" rel="noopener noreferrer"
+                class="btn btn-secondary btn-full">
+                VChatTalk Repo
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© 2026 Trần Trung Chiến · <span data-i18n="footerNote">Trang hồ sơ ứng tuyển (Recruiter Demo Portfolio)</span>
+      </p>
+      <a href="#top" class="back-to-top" data-i18n="backToTop">Lên đầu trang ↑</a>
+    </div>
+  </footer>
+
+  <!-- CV Preview Modal -->
+  <div class="modal-backdrop" id="cvModal" hidden role="dialog" aria-modal="true" aria-labelledby="cvModalTitle">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <h3 id="cvModalTitle">Xem trước CV</h3>
+        <div class="modal-header-actions">
+          <div class="modal-switch">
+            <button type="button" class="btn btn-sm btn-secondary modal-cv-tab active"
+              data-src="assets/TranTrungChien-CV-IT.pdf">CV IT Tổng hợp</button>
+            <button type="button" class="btn btn-sm btn-secondary modal-cv-tab"
+              data-src="assets/TranTrungChien-CV-D365.pdf">CV D365 / .NET</button>
+          </div>
+          <a id="cvModalDownload" href="assets/TranTrungChien-CV-IT.pdf" download class="btn btn-sm btn-primary"
+            data-i18n="btnDownload">Tải về</a>
+          <button type="button" class="modal-close" id="closeCvModal" aria-label="Đóng">✕</button>
+        </div>
+      </div>
+      <div class="modal-body">
+        <iframe id="cvFrame" src="" title="CV PDF Preview"></iframe>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+
+</html>
