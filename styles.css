@@ -24,7 +24,8 @@
   --radius-sm: 8px;
   --radius-md: 12px;
   --radius-lg: 18px;
-  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-display: 'Space Grotesk', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
   --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
 }
 
@@ -32,12 +33,6 @@
 *::before,
 *::after {
   box-sizing: border-box;
-}
-
-html {
-  scroll-behavior: smooth;
-  scroll-padding-top: 84px;
-  color-scheme: dark;
 }
 
 html {
@@ -56,10 +51,30 @@ body {
   overflow-x: hidden;
 }
 
+/* Scroll Progress Indicator */
+.scroll-progress-track {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  z-index: 80;
+  background: rgba(15, 23, 42, 0.45);
+  pointer-events: none;
+}
+
+.scroll-progress-bar {
+  height: 100%;
+  width: 0%;
+  background: linear-gradient(90deg, #2563eb, #38bdf8, #2dd4bf);
+  box-shadow: 0 0 12px rgba(56, 189, 248, 0.75);
+  transition: width 0.08s linear;
+}
+
 /* ============================================================
-   IT Tech Background Layers
+   3D WebGL & Spatial Tech Background Layers
    ============================================================ */
-.tech-bg-canvas {
+.webgl-3d-canvas {
   position: fixed;
   inset: 0;
   z-index: 0;
@@ -392,10 +407,11 @@ button {
 
 .hero-title {
   margin: 0;
-  font-size: clamp(2.1rem, 4.2vw, 3.15rem);
-  font-weight: 800;
-  letter-spacing: -0.025em;
-  line-height: 1.15;
+  font-family: var(--font-display);
+  font-size: clamp(2.15rem, 4.3vw, 3.25rem);
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  line-height: 1.12;
   background: linear-gradient(135deg, #ffffff 30%, #bae6fd 100%);
   -webkit-background-clip: text;
   background-clip: text;
@@ -1372,6 +1388,48 @@ button {
 .reveal-item.is-visible {
   opacity: 1;
   transform: translateY(0);
+}
+
+.section-title,
+.profile-name,
+.timeline-company,
+.project-title {
+  font-family: var(--font-display);
+}
+
+/* 3D Tilt & Cursor Spotlight Cards */
+.profile-card,
+.project-card,
+.skill-card,
+.edu-card {
+  position: relative;
+  overflow: hidden;
+  transform-style: preserve-3d;
+  transition: transform 0.22s ease-out, box-shadow 0.22s ease, border-color 0.22s ease;
+}
+
+.profile-card::after,
+.project-card::after,
+.skill-card::after,
+.edu-card::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0;
+  background: radial-gradient(
+    320px circle at var(--mx, 50%) var(--my, 50%),
+    rgba(56, 189, 248, 0.14),
+    transparent 68%
+  );
+  transition: opacity 0.25s ease;
+}
+
+.profile-card:hover::after,
+.project-card:hover::after,
+.skill-card:hover::after,
+.edu-card:hover::after {
+  opacity: 1;
 }
 
 @media (prefers-reduced-motion: reduce) {
